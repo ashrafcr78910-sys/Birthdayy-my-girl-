@@ -1,0 +1,86 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:sans-serif;
+}
+
+body{
+    overflow:hidden;
+    background:black;
+    color:white;
+}
+
+.bg-video{
+    position:fixed;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+}
+
+.overlay{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+    z-index:-1;
+}
+
+.password-screen, .countdown-screen, .date-screen{
+    position:fixed;
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    background:black;
+    z-index:999;
+}
+
+.password-screen input{
+    padding:15px;
+    border-radius:15px;
+    border:none;
+    text-align:center;
+}
+
+.password-screen button{
+    margin-top:10px;
+    padding:10px 25px;
+    border:none;
+    border-radius:15px;
+    background:#ff4fa3;
+    color:white;
+    cursor:pointer;
+}
+
+.countdown-screen, .date-screen{
+    display:none;
+    font-size:80px;
+    color:#ffb6d9;
+}
+
+.main-content{
+    display:none;
+    padding:40px;
+    text-align:center;
+}
+
+.photo{
+    width:180px;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+    margin:10px;
+}
+
+.voice-btn{
+    margin-top:20px;
+    padding:15px 30px;
+    border-radius:30px;
+    background:#ff4fa3;
+    border:none;
+    color:white;
+}
